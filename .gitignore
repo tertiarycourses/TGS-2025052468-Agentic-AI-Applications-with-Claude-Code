@@ -48,3 +48,10 @@ courseware/archive/
 # Facilitator Guide: never on GitHub, nothing assessment-related (owner rule, 7 Nov 2026)
 **/FG_*
 **/FG-*
+
+# Superseded versions at any depth, iCloud conflict copies, trainer-only lab solutions
+archive/
+* [2-9].*
+* [2-9]
+labs/*/solution/
+/trainer/

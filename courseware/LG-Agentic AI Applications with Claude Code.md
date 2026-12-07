@@ -1,12 +1,14 @@
 # Learner Guide — Agentic AI Applications with Claude Code
 
-TGS Ref No: TGS-2025052468 · Version 2.7 · Tertiary Infotech Academy Pte Ltd (UEN 201200696W)
+TGS Ref No: TGS-2025052468 · Version 2.8 · Tertiary Infotech Academy Pte Ltd (UEN 201200696W)
 
 The Word and PDF versions carry the figures.
 
 ### How to Use This Guide
 
 This learner guide follows the three topics of the course and contains step-by-step instructions for every hands-on activity. Keep it open beside Claude Code as you work. During the open-book assessment you may refer to this guide, the slides and any approved materials.
+
+Trainer deck: Agentic AI Applications with Claude Code - v31.pptx (98 slides). Slide numbers refer to this deck.
 
 By the end of the course you will have built, deployed, tested, secured and optimised a real software-development company website — entirely with Claude Code.
 
@@ -413,6 +415,9 @@ Reference repo: https://github.com/alfredang/softwaredevleopment
 
 > Deliverable: Working, copy-paste-ready code that runs by opening the file in a browser — no build step.
 
+
+**Check yourself:** scan the QR code on slide 57, or open “Topic 1 quiz” in your class Lesson on the TMS. Five scenario questions; the right answers and explanations appear as soon as you submit.
+
 ## Topic 2 — Commands, Tools and Skills
 
 ### 2.0 The .claude Directory
@@ -425,7 +430,7 @@ Project scope — <project>/.claude/: settings.json (shared) and settings.local.
 
 User scope applies everywhere; project scope is committed so your whole team shares the same commands, skills, agents and settings.
 
-User level vs project level — where each customisation lives. Every customisation can be stored at two levels. User level (~/.claude/) applies to ALL your projects; project level (<project>/.claude/) applies only to that ONE project and travels with it in git (slide 59):
+User level vs project level — where each customisation lives. Every customisation can be stored at two levels. User level (~/.claude/) applies to ALL your projects; project level (<project>/.claude/) applies only to that ONE project and travels with it in git (slide 60):
 
 Commands — user: ~/.claude/commands/<name>.md; project: <project>/.claude/commands/<name>.md.
 
@@ -625,6 +630,9 @@ Run the seo-audit skill on my website and apply the recommended changes
 ```
 
 - Commit and push the improvements to GitHub.
+
+**Check yourself:** scan the QR code on slide 72, or open “Topic 2 quiz” in your class Lesson on the TMS. Five scenario questions; the right answers and explanations appear as soon as you submit.
+
 ## Topic 3 — Agents, Hooks and Security
 
 ### 3.1 Sub Agents
@@ -894,6 +902,9 @@ Goal: Put the AI security controls to work on your own project, then ship the fi
 - Run the lead-magnet UX review and apply what you agree with.
 - Deploy the final version — run /gitpush, then verify the live site end to end.
 - Check your three PP screenshots: the live site (Task 1), the redesign (Task 2) and your hook (Task 3).
+
+**Check yourself:** scan the QR code on slide 93, or open “Topic 3 quiz” in your class Lesson on the TMS. Five scenario questions; the right answers and explanations appear as soon as you submit.
+
 ### Key Concepts Summary — What Triggers What
 
 Claude Code can be extended in six ways. They differ mainly in what makes Claude load them: some are always present, some are pulled in only when relevant, some you fire yourself, and some are fired by an event or by another agent. Choosing the right mechanism is mostly a question of matching the trigger to the job.

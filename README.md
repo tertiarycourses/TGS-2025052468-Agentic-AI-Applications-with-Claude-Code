@@ -21,7 +21,7 @@
 
 A hands-on, one-day WSQ course on building real applications with **Claude Code**, Anthropic's agentic coding tool. Learners go from a plain-English goal to a deployed, tested website using the agentic loop, context engineering, custom slash commands, MCP tools, agent skills, sub agents, hooks and AI security controls.
 
-The course follows one simple structure: one topic, one activity, one lab, one Practical Performance task, culminating in final testing, security and deployment checks. It suits developers, technical professionals and technically-minded non-developers who want to work productively with an AI coding agent.
+The course follows one simple structure: one topic, one activity, one lab, one Practical Performance task, culminating in final testing, security and deployment checks. Each topic ends with a five-question quiz on the LMS that learners open by scanning the QR code on the slide. It suits developers, technical professionals and technically-minded non-developers who want to work productively with an AI coding agent.
 
 ## Learning Outcomes
 
@@ -57,13 +57,13 @@ By the end of this course, learners will be able to:
 
 ## Courseware
 
-The current public courseware package (slide deck v30.0, 20 Nov 2026):
+The current public courseware package (slide deck v31.0, 8 Dec 2026):
 
 | Material | Editable | PDF |
 |---|---|---|
-| Slide deck (95 slides) | [PPTX](<courseware/Agentic AI Applications with Claude Code - v30.pptx>) | [PDF](<courseware/Agentic AI Applications with Claude Code - v30.pdf>) |
-| Learner Guide (v2.7) | [DOCX](<courseware/LG-Agentic AI Applications with Claude Code.docx>) | [PDF](<courseware/LG-Agentic AI Applications with Claude Code.pdf>) |
-| Lesson Plan (v2.7) | [DOCX](<courseware/LP-Agentic AI Applications with Claude Code.docx>) | [PDF](<courseware/LP-Agentic AI Applications with Claude Code.pdf>) |
+| Slide deck (98 slides) | [PPTX](<courseware/Agentic AI Applications with Claude Code - v31.pptx>) | [PDF](<courseware/Agentic AI Applications with Claude Code - v31.pdf>) |
+| Learner Guide (v2.8) | [DOCX](<courseware/LG-Agentic AI Applications with Claude Code.docx>) | [PDF](<courseware/LG-Agentic AI Applications with Claude Code.pdf>) |
+| Lesson Plan (v2.8) | [DOCX](<courseware/LP-Agentic AI Applications with Claude Code.docx>) | [PDF](<courseware/LP-Agentic AI Applications with Claude Code.pdf>) |
 
 The Learner Guide is also available as [Markdown](<courseware/LG-Agentic AI Applications with Claude Code.md>).
 
@@ -72,12 +72,12 @@ The Learner Guide is also available as [Markdown](<courseware/LG-Agentic AI Appl
 ```
 .
 ├── courseware/                  # Trainer & learner materials
-│   ├── Agentic AI Applications with Claude Code - v30.pptx   # Slide deck (95 slides)
-│   ├── Agentic AI Applications with Claude Code - v30.pdf
-│   ├── LG-Agentic AI Applications with Claude Code.docx      # Learner Guide  (v2.7)
+│   ├── Agentic AI Applications with Claude Code - v31.pptx   # Slide deck (98 slides)
+│   ├── Agentic AI Applications with Claude Code - v31.pdf
+│   ├── LG-Agentic AI Applications with Claude Code.docx      # Learner Guide  (v2.8)
 │   ├── LG-Agentic AI Applications with Claude Code.pdf
 │   ├── LG-Agentic AI Applications with Claude Code.md
-│   ├── LP-Agentic AI Applications with Claude Code.docx      # Lesson Plan    (v2.7)
+│   ├── LP-Agentic AI Applications with Claude Code.docx      # Lesson Plan    (v2.8)
 │   └── LP-Agentic AI Applications with Claude Code.pdf
 ├── labs/                       # One lab per topic
 │   ├── lab1-seven-steps/
